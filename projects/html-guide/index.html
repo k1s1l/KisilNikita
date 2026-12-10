@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Довідник з HTML — Микита Кисіль</title>
+  <link rel="icon" href="../../img/favicon.svg" type="image/svg+xml">
+  <style>
+    * { box-sizing: border-box; margin: 0; }
+    body { font-family: Georgia, "Times New Roman", serif; background: #fffaf3; color: #2b2118; line-height: 1.7; }
+    header { background: #f97316; color: #fff; padding: 2.5rem 1rem; text-align: center; }
+    header h1 { font-size: 2.3rem; }
+    header a { color: #fff; }
+    .layout { max-width: 1050px; margin: 0 auto; display: grid; grid-template-columns: 230px 1fr; gap: 2rem; padding: 2rem 1rem; }
+    nav { position: sticky; top: 1rem; align-self: start; font-family: system-ui, sans-serif; }
+    nav ol { padding-left: 1.2rem; }
+    nav a { color: #9a3412; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    article section { margin-bottom: 2.2rem; }
+    h2 { font-family: system-ui, sans-serif; color: #9a3412; margin-bottom: .6rem; border-bottom: 2px solid #fed7aa; padding-bottom: .3rem; }
+    p, ul, ol { margin-bottom: .7rem; }
+    li { margin-bottom: .2rem; }
+    code { font-family: Consolas, monospace; background: #ffedd5; padding: .05em .35em; border-radius: 4px; font-size: .9em; }
+    pre { background: #1b1e2b; color: #e8eaf4; padding: 1rem; border-radius: 10px; overflow-x: auto; margin-bottom: .8rem; font-size: .9rem; }
+    pre code { background: none; color: inherit; padding: 0; }
+    table { border-collapse: collapse; width: 100%; margin-bottom: .8rem; font-family: system-ui, sans-serif; font-size: .95rem; }
+    th, td { border: 1px solid #fed7aa; padding: .5rem .7rem; text-align: left; vertical-align: top; }
+    th { background: #ffedd5; }
+    footer { text-align: center; padding: 2rem; font-family: system-ui, sans-serif; }
+    footer a { color: #9a3412; font-weight: 600; }
+    @media (max-width: 760px) { .layout { grid-template-columns: 1fr; } nav { position: static; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Довідник з HTML</h1>
+    <p>Короткий конспект основ мови розмітки з прикладами</p>
+  </header>
+
+  <div class="layout">
+    <nav aria-label="Зміст">
+      <strong>Зміст</strong>
+      <ol>
+        <li><a href="#tags">Теги</a></li>
+        <li><a href="#pair">Парні й одинарні</a></li>
+        <li><a href="#structure">Структура сторінки</a></li>
+        <li><a href="#attrs">Глобальні атрибути</a></li>
+        <li><a href="#block">Блокові й рядкові</a></li>
+        <li><a href="#links">Посилання</a></li>
+        <li><a href="#images">Зображення</a></li>
+        <li><a href="#lists">Списки</a></li>
+      </ol>
+    </nav>
+
+    <article>
+      <section id="tags">
+        <h2>1. Що таке теги</h2>
+        <p><strong>Тег</strong> — команда мови HTML у кутових дужках, наприклад <code>&lt;p&gt;</code>. Теги вказують браузеру, як показати вміст, і задають структуру документа. Тег разом із вмістом утворює <strong>елемент</strong>. Самі теги на сторінці не видно.</p>
+      </section>
+
+      <section id="pair">
+        <h2>2. Парні й одинарні теги</h2>
+        <table>
+          <tr><th>Парні</th><th>Одинарні</th></tr>
+          <tr><td>Мають відкривальний і закривальний тег, охоплюють вміст</td><td>Складаються з одного тегу, вмісту не мають</td></tr>
+          <tr><td><code>&lt;p&gt;…&lt;/p&gt;</code>, <code>&lt;div&gt;…&lt;/div&gt;</code></td><td><code>&lt;br&gt;</code>, <code>&lt;img&gt;</code>, <code>&lt;hr&gt;</code>, <code>&lt;input&gt;</code></td></tr>
+        </table>
+      </section>
+
+      <section id="structure">
+        <h2>3. Найпростіша структура сторінки</h2>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="uk"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;Назва сторінки&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;Заголовок&lt;/h1&gt;
+  &lt;p&gt;Вміст сторінки.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      </section>
+
+      <section id="attrs">
+        <h2>4. Глобальні атрибути</h2>
+        <p>Підходять майже до всіх тегів: <code>id</code>, <code>class</code>, <code>style</code>, <code>title</code>, <code>lang</code>, <code>dir</code>, <code>hidden</code>, <code>tabindex</code>, <code>accesskey</code>, <code>contenteditable</code>, <code>draggable</code>, <code>spellcheck</code>, <code>translate</code>, <code>data-*</code>.</p>
+      </section>
+
+      <section id="block">
+        <h2>5. Блокові й рядкові елементи</h2>
+        <table>
+          <tr><th>Блокові</th><th>Рядкові</th></tr>
+          <tr><td>Починаються з нового рядка, займають усю ширину</td><td>Стоять у рядку з текстом, ширина за вмістом</td></tr>
+          <tr><td><code>div</code>, <code>p</code>, <code>h1–h6</code>, <code>ul</code>, <code>table</code></td><td><code>span</code>, <code>a</code>, <code>b</code>, <code>em</code>, <code>img</code></td></tr>
+        </table>
+      </section>
+
+      <section id="links">
+        <h2>6. Посилання</h2>
+        <p>Основні атрибути: <code>href</code>, <code>target</code>, <code>title</code>, <code>rel</code>, <code>download</code>.</p>
+<pre><code>&lt;!-- абсолютний шлях --&gt;
+&lt;a href="https://example.com/about.html" target="_blank"&gt;Сайт&lt;/a&gt;
+&lt;!-- відносні шляхи --&gt;
+&lt;a href="about.html"&gt;Та сама папка&lt;/a&gt;
+&lt;a href="../index.html"&gt;Рівнем вище&lt;/a&gt;</code></pre>
+      </section>
+
+      <section id="images">
+        <h2>7. Зображення</h2>
+        <p>Атрибути: <code>src</code> (обов'язковий), <code>alt</code>, <code>width</code>, <code>height</code>, <code>title</code>, <code>loading</code>, <code>srcset</code>. Формати: JPEG, PNG, GIF, SVG, WebP, AVIF, ICO.</p>
+<pre><code>&lt;img src="cat.jpg" alt="Кіт" width="300" loading="lazy"&gt;</code></pre>
+      </section>
+
+      <section id="lists">
+        <h2>8. Списки</h2>
+        <ul>
+          <li><strong>Маркований</strong> — <code>&lt;ul&gt;</code> + <code>&lt;li&gt;</code></li>
+          <li><strong>Нумерований</strong> — <code>&lt;ol&gt;</code> + <code>&lt;li&gt;</code> (атрибути <code>type</code>, <code>start</code>, <code>reversed</code>)</li>
+          <li><strong>Список визначень</strong> — <code>&lt;dl&gt;</code>, <code>&lt;dt&gt;</code>, <code>&lt;dd&gt;</code></li>
+          <li><strong>Вкладений</strong> — список усередині <code>&lt;li&gt;</code></li>
+        </ul>
+        <dl>
+          <dt><strong>HTML</strong></dt><dd>Мова гіпертекстової розмітки.</dd>
+          <dt><strong>CSS</strong></dt><dd>Мова опису зовнішнього вигляду сторінки.</dd>
+        </dl>
+      </section>
+    </article>
+  </div>
+
+  <footer><a href="../../projects.html">← Назад до портфоліо</a></footer>
+</body>
+</html>

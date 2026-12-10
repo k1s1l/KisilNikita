@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Навички — Микита Кисіль</title>
+  <meta name="description" content="Технічні навички Микити Кисіля: HTML, CSS, JavaScript, Git, інструменти.">
+  <meta name="author" content="Микита Кисіль">
+  <meta property="og:title" content="Навички — Микита Кисіль">
+  <meta property="og:description" content="Технічні навички Микити Кисіля: HTML, CSS, JavaScript, Git, інструменти.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="logo-mark">МК</span>Микита Кисіль</a>
+      <nav class="nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про мене</a></li>
+          <li><a href="skills.html">Навички</a></li>
+          <li><a href="projects.html">Проєкти</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Змінити тему">🌙</button>
+        <button class="icon-btn burger" aria-label="Меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Що я знаю</span>
+        <h1>Навички</h1>
+        <p class="lead">Технології, з якими я працюю, та інструменти, якими користуюся щодня.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container grid grid-2">
+        <div class="card reveal">
+          <h3>Мови та технології</h3><br>
+          <div class="skill"><div class="skill-top"><span>HTML5</span><span>впевнено</span></div><div class="bar"><i data-value="85"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>CSS3 (Flexbox, Grid)</span><span>впевнено</span></div><div class="bar"><i data-value="75"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>Адаптивна верстка</span><span>добре</span></div><div class="bar"><i data-value="70"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>JavaScript</span><span>вивчаю</span></div><div class="bar"><i data-value="50"></i></div></div>
+          <div class="skill"><div class="skill-top"><span>Git і GitHub</span><span>вивчаю</span></div><div class="bar"><i data-value="45"></i></div></div>
+        </div>
+        <div class="card reveal">
+          <h3>Інструменти</h3><br>
+          <div class="chips">
+            <span class="chip">💻 VS Code</span><span class="chip">🐙 GitHub</span><span class="chip">🌐 GitHub Pages</span>
+            <span class="chip">🧭 Chrome DevTools</span><span class="chip">🎨 Figma</span><span class="chip">🧩 Google Sites</span>
+            <span class="chip">📄 MS Office</span><span class="chip">📘 MDN Web Docs</span>
+          </div>
+          <br><h3>Особисті якості</h3><br>
+          <div class="chips">
+            <span class="chip">Уважність до деталей</span><span class="chip">Швидко вчуся</span>
+            <span class="chip">Відповідальність</span><span class="chip">Вміння шукати рішення</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">На практиці</span><h2>Де я застосував навички</h2></div>
+        <div class="table-wrap reveal">
+          <table>
+            <thead><tr><th>Навичка</th><th>Що саме зроблено</th><th>Проєкт</th></tr></thead>
+            <tbody>
+              <tr><td>Семантичний HTML</td><td><code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;footer&gt;</code></td><td><a href="projects/html-guide/">Довідник з HTML</a></td></tr>
+              <tr><td>CSS Grid</td><td>Сітка кнопок калькулятора</td><td><a href="projects/calculator/">Калькулятор</a></td></tr>
+              <tr><td>CSS-змінні</td><td>Світла й темна тема сайту</td><td><a href="index.html">Портфоліо</a></td></tr>
+              <tr><td>JavaScript + DOM</td><td>Додавання, фільтр і видалення завдань</td><td><a href="projects/todo/">Список справ</a></td></tr>
+              <tr><td>localStorage</td><td>Збереження завдань і вибраної теми</td><td><a href="projects/todo/">Список справ</a></td></tr>
+              <tr><td>Валідація форм</td><td>Перевірка імені, пошти та тексту</td><td><a href="contacts.html">Контакти</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Далі</span><h2>Що планую вивчити</h2></div>
+        <div class="grid grid-3">
+          <div class="card reveal"><div class="card-icon">⚛️</div><h3>React</h3><p>Компоненти та стан — щоб будувати складніші інтерфейси.</p></div>
+          <div class="card reveal"><div class="card-icon">🔌</div><h3>Робота з API</h3><p>Отримання даних із сервера через <code>fetch</code> і їх відображення на сторінці.</p></div>
+          <div class="card reveal"><div class="card-icon">🧪</div><h3>Тестування</h3><p>Перевірка коду автоматичними тестами, щоб менше помилок потрапляло на сайт.</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span class="year">2026</span> Микита Кисіль. Сайт-портфоліо.</span>
+      <span><a href="https://github.com/k1s1l" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/k1s1l/KisilNikita" target="_blank" rel="noopener">Код сайту</a></span>
+    </div>
+  </footer>
+  <button class="icon-btn to-top" aria-label="Нагору">↑</button>
+</body>
+</html>

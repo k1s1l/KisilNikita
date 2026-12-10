@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти — Микита Кисіль</title>
+  <meta name="description" content="Як зв'язатися з Микитою Кисілем: форма зворотного зв'язку, пошта, GitHub.">
+  <meta name="author" content="Микита Кисіль">
+  <meta property="og:title" content="Контакти — Микита Кисіль">
+  <meta property="og:description" content="Як зв'язатися з Микитою Кисілем: форма зворотного зв'язку, пошта, GitHub.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="logo-mark">МК</span>Микита Кисіль</a>
+      <nav class="nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про мене</a></li>
+          <li><a href="skills.html">Навички</a></li>
+          <li><a href="projects.html">Проєкти</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Змінити тему">🌙</button>
+        <button class="icon-btn burger" aria-label="Меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Зв'язок</span>
+        <h1>Контакти</h1>
+        <p class="lead">Маєте питання, пропозицію чи відгук про сайт? Напишіть — я відповім.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:2rem">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <ul class="contact-list">
+            <li><a href="mailto:your-email@example.com"><span class="card-icon" style="margin:0">✉️</span><span>Електронна пошта<small>your-email@example.com</small></span></a></li>
+            <li><a href="https://github.com/k1s1l" target="_blank" rel="noopener"><span class="card-icon" style="margin:0">🐙</span><span>GitHub<small>github.com/k1s1l</small></span></a></li>
+            <li><a href="https://github.com/k1s1l/KisilNikita" target="_blank" rel="noopener"><span class="card-icon" style="margin:0">📁</span><span>Код цього сайту<small>github.com/k1s1l/KisilNikita</small></span></a></li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>Форма зворотного зв'язку</h3>
+          <form id="contact-form" data-email="your-email@example.com" novalidate>
+            <label>Ваше ім'я<input name="name" autocomplete="name" placeholder="Наприклад, Олена"><span class="error" data-error="name"></span></label>
+            <label>Електронна пошта<input name="email" type="email" autocomplete="email" placeholder="name@example.com"><span class="error" data-error="email"></span></label>
+            <label>Тема
+              <select name="topic">
+                <option>Питання</option><option>Пропозиція співпраці</option><option>Відгук про сайт</option>
+              </select>
+            </label>
+            <label>Повідомлення<textarea name="message" placeholder="Ваше повідомлення..."></textarea><span class="error" data-error="message"></span></label>
+            <button class="btn btn-primary" type="submit">Надіслати</button>
+            <p class="form-note">Після натискання відкриється ваша поштова програма з уже заповненим листом.</p>
+            <p class="form-msg" role="status">Дякую! Лист підготовлено в поштовій програмі.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container" style="max-width:760px">
+        <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2>Часті питання</h2></div>
+        <details class="reveal"><summary>На чому зроблено цей сайт?</summary><p>На чистих HTML, CSS і JavaScript, без конструкторів і фреймворків. Сайт розміщено безкоштовно через GitHub Pages.</p></details>
+        <details class="reveal"><summary>Чи можна подивитися код?</summary><p>Так, увесь код відкритий у репозиторії на GitHub — посилання є ліворуч і внизу кожної сторінки.</p></details>
+        <details class="reveal"><summary>Чи працює сайт на телефоні?</summary><p>Так, верстка адаптивна: на вузьких екранах меню ховається в кнопку ☰, а картки вишиковуються в одну колонку.</p></details>
+        <details class="reveal"><summary>Як швидко ви відповідаєте?</summary><p>Зазвичай протягом одного-двох днів.</p></details>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span class="year">2026</span> Микита Кисіль. Сайт-портфоліо.</span>
+      <span><a href="https://github.com/k1s1l" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/k1s1l/KisilNikita" target="_blank" rel="noopener">Код сайту</a></span>
+    </div>
+  </footer>
+  <button class="icon-btn to-top" aria-label="Нагору">↑</button>
+</body>
+</html>

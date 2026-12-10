@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Про мене — Микита Кисіль</title>
+  <meta name="description" content="Хто такий Микита Кисіль: навчання, інтереси, цілі в IT.">
+  <meta name="author" content="Микита Кисіль">
+  <meta property="og:title" content="Про мене — Микита Кисіль">
+  <meta property="og:description" content="Хто такий Микита Кисіль: навчання, інтереси, цілі в IT.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="logo-mark">МК</span>Микита Кисіль</a>
+      <nav class="nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про мене</a></li>
+          <li><a href="skills.html">Навички</a></li>
+          <li><a href="projects.html">Проєкти</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Змінити тему">🌙</button>
+        <button class="icon-btn burger" aria-label="Меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Знайомство</span>
+        <h1>Про мене</h1>
+        <p class="lead">Коротко про те, хто я, як прийшов у веб-розробку і куди рухаюся далі.</p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container about-grid">
+        <div class="photo reveal"><svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ілюстрація: робоче місце розробника">
+  <defs>
+    <linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="40" fill="url(#ga)"/>
+  <circle cx="330" cy="70" r="90" fill="#fff" opacity=".08"/>
+  <circle cx="60" cy="350" r="110" fill="#fff" opacity=".06"/>
+  <rect x="70" y="95" width="260" height="170" rx="16" fill="#171b2e"/>
+  <rect x="70" y="95" width="260" height="28" rx="16" fill="#272d55"/>
+  <circle cx="92" cy="109" r="6" fill="#ef4444"/><circle cx="112" cy="109" r="6" fill="#eab308"/><circle cx="132" cy="109" r="6" fill="#22c55e"/>
+  <g font-family="monospace" font-size="15">
+    <text x="92" y="155" fill="#818cf8">const</text><text x="142" y="155" fill="#e8eaf4">dev = {</text>
+    <text x="110" y="180" fill="#22d3ee">name</text><text x="150" y="180" fill="#e8eaf4">:</text><text x="162" y="180" fill="#fbbf24">'Микита'</text>
+    <text x="110" y="205" fill="#22d3ee">learning</text><text x="186" y="205" fill="#e8eaf4">:</text><text x="198" y="205" fill="#86efac">true</text>
+    <text x="92" y="230" fill="#e8eaf4">};</text>
+  </g>
+  <rect x="180" y="265" width="40" height="30" fill="#272d55"/>
+  <rect x="130" y="292" width="140" height="12" rx="6" fill="#171b2e"/>
+  <circle cx="330" cy="300" r="34" fill="#fff"/>
+  <text x="330" y="311" font-family="sans-serif" font-weight="800" font-size="28" fill="#4f46e5" text-anchor="middle">МК</text>
+</svg></div>
+        <div class="about-text reveal">
+          <h2>Мене звати Микита</h2>
+          <p>Я студент, який вивчає інформаційні технології та веб-розробку. Найбільше мені подобається момент, коли кілька рядків коду перетворюються на сторінку, яку може відкрити будь-хто у світі.</p>
+          <p>Почав із простих HTML-сторінок на практичних заняттях, потім розібрався з CSS і адаптивною версткою, а зараз вивчаю JavaScript. Кожну нову тему намагаюся одразу закріпити невеликим проєктом — так з'явилися калькулятор, список справ і довідник з HTML, які є в цьому портфоліо.</p>
+          <p>Мені важливо, щоб сайт був не тільки гарним, а й зручним: швидко завантажувався, мав зрозумілу навігацію та однаково добре працював на телефоні й комп'ютері.</p>
+          <ul class="facts">
+            <li><small>Напрям</small>Веб-розробка (Front-end)</li>
+            <li><small>Зараз вивчаю</small>JavaScript, Git</li>
+            <li><small>Мови</small>Українська, англійська</li>
+            <li><small>Код</small><a href="https://github.com/k1s1l" target="_blank" rel="noopener">github.com/k1s1l</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Шлях</span><h2>Мій шлях у веб-розробці</h2></div>
+        <div class="timeline">
+          <div class="timeline-item reveal"><time>Крок 1</time><h3>Перша HTML-сторінка</h3><p>Познайомився зі структурою документа, тегами, атрибутами, посиланнями, зображеннями та списками.</p></div>
+          <div class="timeline-item reveal"><time>Крок 2</time><h3>CSS і адаптивна верстка</h3><p>Опанував селектори, Flexbox, Grid і медіазапити. Навчився робити сторінки, які підлаштовуються під будь-який екран.</p></div>
+          <div class="timeline-item reveal"><time>Крок 3</time><h3>JavaScript</h3><p>Почав додавати інтерактивність: обробка подій, робота з DOM, перевірка форм, збереження даних у браузері.</p></div>
+          <div class="timeline-item reveal"><time>Зараз</time><h3>Власне портфоліо</h3><p>Зібрав роботи на одному сайті, розмістив код на GitHub і опублікував сайт через GitHub Pages.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Поза кодом</span><h2>Інтереси та цілі</h2></div>
+        <div class="grid grid-3">
+          <div class="card reveal"><div class="card-icon">🎯</div><h3>Ціль на рік</h3><p>Впевнено писати на JavaScript і зробити перший проєкт з фреймворком (React або Vue).</p></div>
+          <div class="card reveal"><div class="card-icon">📚</div><h3>Самонавчання</h3><p>Документація MDN, відеоуроки та практика на реальних задачах — щотижня хоча б одна нова тема.</p></div>
+          <div class="card reveal"><div class="card-icon">🤝</div><h3>Командна робота</h3><p>Хочу працювати в команді над справжнім продуктом і вчитися в досвідченіших розробників.</p></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span class="year">2026</span> Микита Кисіль. Сайт-портфоліо.</span>
+      <span><a href="https://github.com/k1s1l" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/k1s1l/KisilNikita" target="_blank" rel="noopener">Код сайту</a></span>
+    </div>
+  </footer>
+  <button class="icon-btn to-top" aria-label="Нагору">↑</button>
+</body>
+</html>

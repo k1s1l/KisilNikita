@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Головна — Микита Кисіль</title>
+  <meta name="description" content="Портфоліо Микити Кисіля — початківця веб-розробника: проєкти, навички та контакти.">
+  <meta name="author" content="Микита Кисіль">
+  <meta property="og:title" content="Головна — Микита Кисіль">
+  <meta property="og:description" content="Портфоліо Микити Кисіля — початківця веб-розробника: проєкти, навички та контакти.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до вмісту</a>
+  <header class="header">
+    <div class="container">
+      <a href="index.html" class="logo"><span class="logo-mark">МК</span>Микита Кисіль</a>
+      <nav class="nav" aria-label="Головне меню">
+        <ul>
+          <li><a href="index.html">Головна</a></li>
+          <li><a href="about.html">Про мене</a></li>
+          <li><a href="skills.html">Навички</a></li>
+          <li><a href="projects.html">Проєкти</a></li>
+          <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="theme-toggle" aria-label="Змінити тему">🌙</button>
+        <button class="icon-btn burger" aria-label="Меню" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge"><span class="dot"></span> Відкритий до навчальних проєктів</span>
+          <h1>Привіт, я <span class="gradient-text">Микита Кисіль</span><br>і я створюю <span class="typing" data-words='["сайти", "інтерфейси", "веб-застосунки"]'></span></h1>
+          <p class="lead">Початківець веб-розробника. Верстаю адаптивні сторінки на HTML і CSS, додаю інтерактивність на JavaScript і публікую свої роботи на GitHub.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="projects.html">Переглянути проєкти →</a>
+            <a class="btn btn-outline" href="contacts.html">Зв'язатися</a>
+          </div>
+        </div>
+        <div class="hero-visual"><svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Ілюстрація: робоче місце розробника">
+  <defs>
+    <linearGradient id="ga" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+  </defs>
+  <rect width="400" height="400" rx="40" fill="url(#ga)"/>
+  <circle cx="330" cy="70" r="90" fill="#fff" opacity=".08"/>
+  <circle cx="60" cy="350" r="110" fill="#fff" opacity=".06"/>
+  <rect x="70" y="95" width="260" height="170" rx="16" fill="#171b2e"/>
+  <rect x="70" y="95" width="260" height="28" rx="16" fill="#272d55"/>
+  <circle cx="92" cy="109" r="6" fill="#ef4444"/><circle cx="112" cy="109" r="6" fill="#eab308"/><circle cx="132" cy="109" r="6" fill="#22c55e"/>
+  <g font-family="monospace" font-size="15">
+    <text x="92" y="155" fill="#818cf8">const</text><text x="142" y="155" fill="#e8eaf4">dev = {</text>
+    <text x="110" y="180" fill="#22d3ee">name</text><text x="150" y="180" fill="#e8eaf4">:</text><text x="162" y="180" fill="#fbbf24">'Микита'</text>
+    <text x="110" y="205" fill="#22d3ee">learning</text><text x="186" y="205" fill="#e8eaf4">:</text><text x="198" y="205" fill="#86efac">true</text>
+    <text x="92" y="230" fill="#e8eaf4">};</text>
+  </g>
+  <rect x="180" y="265" width="40" height="30" fill="#272d55"/>
+  <rect x="130" y="292" width="140" height="12" rx="6" fill="#171b2e"/>
+  <circle cx="330" cy="300" r="34" fill="#fff"/>
+  <text x="330" y="311" font-family="sans-serif" font-weight="800" font-size="28" fill="#4f46e5" text-anchor="middle">МК</text>
+</svg></div>
+      </div>
+      <div class="container">
+        <div class="stats reveal">
+          <div class="stat"><b>4</b><span>проєкти в портфоліо</span></div>
+          <div class="stat"><b>5</b><span>технологій і інструментів</span></div>
+          <div class="stat"><b>100%</b><span>адаптивна верстка</span></div>
+          <div class="stat"><b>24/7</b><span>сайт доступний онлайн</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Чим займаюся</span>
+          <h2>Що я вмію робити</h2>
+          <p class="lead">Від розмітки першої сторінки до її публікації в інтернеті.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card reveal"><div class="card-icon">🧱</div><h3>Верстка</h3><p>Семантична розмітка HTML5, зрозуміла для браузерів, пошукових систем і програм екранного читання.</p></div>
+          <div class="card reveal"><div class="card-icon">🎨</div><h3>Стилі й адаптивність</h3><p>CSS Flexbox і Grid, змінні, анімації та медіазапити, щоб сайт добре виглядав і на телефоні, і на ПК.</p></div>
+          <div class="card reveal"><div class="card-icon">⚡</div><h3>Інтерактивність</h3><p>JavaScript для форм, фільтрів, перемикання теми та невеликих застосунків, які працюють просто в браузері.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Роботи</span>
+          <h2>Обрані проєкти</h2>
+        </div>
+        <div class="grid grid-3">
+        <article class="card project-card reveal" data-cat="js">
+          <div class="preview"><svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Прев'ю калькулятора">
+  <defs><linearGradient id="gc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f46e5"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+  <rect width="320" height="180" fill="url(#gc)"/>
+  <rect x="105" y="18" width="110" height="144" rx="14" fill="#171b2e"/>
+  <rect x="115" y="28" width="90" height="26" rx="6" fill="#272d55"/>
+  <text x="198" y="47" fill="#e8eaf4" font-family="monospace" font-size="14" text-anchor="end">128</text>
+  <g fill="#2a3052">
+    <rect x="115" y="62" width="20" height="20" rx="5"/><rect x="138" y="62" width="20" height="20" rx="5"/><rect x="161" y="62" width="20" height="20" rx="5"/>
+    <rect x="115" y="86" width="20" height="20" rx="5"/><rect x="138" y="86" width="20" height="20" rx="5"/><rect x="161" y="86" width="20" height="20" rx="5"/>
+    <rect x="115" y="110" width="20" height="20" rx="5"/><rect x="138" y="110" width="20" height="20" rx="5"/><rect x="161" y="110" width="20" height="20" rx="5"/>
+    <rect x="115" y="134" width="43" height="20" rx="5"/><rect x="161" y="134" width="20" height="20" rx="5"/>
+  </g>
+  <g fill="#818cf8"><rect x="184" y="62" width="20" height="20" rx="5"/><rect x="184" y="86" width="20" height="20" rx="5"/><rect x="184" y="110" width="20" height="20" rx="5"/></g>
+  <rect x="184" y="134" width="20" height="20" rx="5" fill="#22d3ee"/>
+</svg></div>
+          <div class="body">
+            <h3>Калькулятор</h3>
+            <p>Калькулятор із чотирма діями, відсотками, зміною знака та керуванням з клавіатури. Захищений від ділення на нуль.</p>
+            <div class="tags"><span class="tag">JavaScript</span><span class="tag">CSS Grid</span></div>
+            <div class="actions">
+              <a class="btn btn-primary btn-sm" href="projects/calculator/">Відкрити</a>
+              <a class="btn btn-outline btn-sm" href="https://github.com/k1s1l/KisilNikita/tree/main/projects/calculator" target="_blank" rel="noopener">Код на GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="card project-card reveal" data-cat="js">
+          <div class="preview"><svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Прев'ю списку справ">
+  <rect width="320" height="180" fill="#0ea5a4"/>
+  <circle cx="290" cy="20" r="60" fill="#14b8a6" opacity=".5"/>
+  <rect x="60" y="22" width="200" height="140" rx="14" fill="#fff"/>
+  <rect x="76" y="36" width="120" height="12" rx="6" fill="#1b1e2b"/>
+  <g font-family="sans-serif" font-size="11" fill="#5b6178">
+    <rect x="76" y="62" width="14" height="14" rx="4" fill="#4f46e5"/><path d="M79 69l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/>
+    <rect x="98" y="66" width="110" height="7" rx="3" fill="#c7cbe0"/>
+    <rect x="76" y="88" width="14" height="14" rx="4" fill="#4f46e5"/><path d="M79 95l3 3 5-6" stroke="#fff" stroke-width="2" fill="none"/>
+    <rect x="98" y="92" width="90" height="7" rx="3" fill="#c7cbe0"/>
+    <rect x="76" y="114" width="14" height="14" rx="4" fill="none" stroke="#9aa1bd" stroke-width="2"/>
+    <rect x="98" y="118" width="130" height="7" rx="3" fill="#1b1e2b"/>
+    <rect x="76" y="140" width="14" height="14" rx="4" fill="none" stroke="#9aa1bd" stroke-width="2"/>
+    <rect x="98" y="144" width="70" height="7" rx="3" fill="#1b1e2b"/>
+  </g>
+</svg></div>
+          <div class="body">
+            <h3>Список справ</h3>
+            <p>Додавання, позначення й видалення завдань, фільтри «усі / активні / виконані». Список зберігається в браузері.</p>
+            <div class="tags"><span class="tag">JavaScript</span><span class="tag">localStorage</span></div>
+            <div class="actions">
+              <a class="btn btn-primary btn-sm" href="projects/todo/">Відкрити</a>
+              <a class="btn btn-outline btn-sm" href="https://github.com/k1s1l/KisilNikita/tree/main/projects/todo" target="_blank" rel="noopener">Код на GitHub</a>
+            </div>
+          </div>
+        </article>
+        <article class="card project-card reveal" data-cat="html">
+          <div class="preview"><svg viewBox="0 0 320 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Прев'ю довідника з HTML">
+  <rect width="320" height="180" fill="#f97316"/>
+  <rect x="40" y="24" width="240" height="132" rx="12" fill="#1b1e2b"/>
+  <circle cx="58" cy="40" r="5" fill="#ef4444"/><circle cx="74" cy="40" r="5" fill="#eab308"/><circle cx="90" cy="40" r="5" fill="#22c55e"/>
+  <g font-family="monospace" font-size="13">
+    <text x="58" y="72" fill="#818cf8">&lt;html&gt;</text>
+    <text x="74" y="92" fill="#22d3ee">&lt;body&gt;</text>
+    <text x="90" y="112" fill="#fbbf24">&lt;h1&gt;<tspan fill="#e8eaf4">HTML</tspan>&lt;/h1&gt;</text>
+    <text x="74" y="132" fill="#22d3ee">&lt;/body&gt;</text>
+    <text x="58" y="150" fill="#818cf8">&lt;/html&gt;</text>
+  </g>
+</svg></div>
+          <div class="body">
+            <h3>Довідник з HTML</h3>
+            <p>Конспект основ HTML: теги, атрибути, блокові й рядкові елементи, посилання, зображення, списки — з прикладами коду.</p>
+            <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Семантика</span></div>
+            <div class="actions">
+              <a class="btn btn-primary btn-sm" href="projects/html-guide/">Відкрити</a>
+              <a class="btn btn-outline btn-sm" href="https://github.com/k1s1l/KisilNikita/tree/main/projects/html-guide" target="_blank" rel="noopener">Код на GitHub</a>
+            </div>
+          </div>
+        </article>
+        </div>
+        <p style="text-align:center;margin-top:2rem"><a class="btn btn-outline" href="projects.html">Усі проєкти</a></p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta reveal">
+          <h2>Маєте ідею чи завдання?</h2>
+          <p>Напишіть мені — обговоримо, як її можна втілити.</p>
+          <a class="btn" href="contacts.html">Написати повідомлення</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span class="year">2026</span> Микита Кисіль. Сайт-портфоліо.</span>
+      <span><a href="https://github.com/k1s1l" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/k1s1l/KisilNikita" target="_blank" rel="noopener">Код сайту</a></span>
+    </div>
+  </footer>
+  <button class="icon-btn to-top" aria-label="Нагору">↑</button>
+</body>
+</html>
